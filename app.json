@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "MarketplaceIkanMobile",
+    "name": "Market Ikan Mujair",
     "slug": "MarketplaceIkanMobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/ikan.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash-ikan.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
